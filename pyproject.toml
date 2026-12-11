@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srt-time-shift"
+version = "0.1.0"
+description = "Move SubRip subtitle cues forward or backward."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+srt-time-shift = "srt_time_shift:main"
+
+[tool.setuptools]
+py-modules = ["srt_time_shift"]
+
+[tool.setuptools.package-dir]
+"" = "src"
